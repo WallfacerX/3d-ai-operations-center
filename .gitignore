@@ -35,3 +35,9 @@ data/*.sqlite
 data/*.sqlite-*
 data/*.sqlite3
 data/*.sqlite3-*
+
+# Keep Blender working files outside the public build.
+*.blend
+*.blend[0-9]*
+*.blend@
+art-source/
